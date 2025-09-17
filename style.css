@@ -1,0 +1,38 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #1D3354;
+    color: #DDDDDD;
+}
+
+header, footer {
+    color: #000000;
+    background-color: #D64045;
+    padding: 40px;
+}
+
+section {
+    min-height: 100vh;
+    background-color: #467599;
+    margin: 40px;
+}
+
+#recipeTitle {
+    padding: 20px;
+}
+
+#recipeData, #recIng {
+    padding: 20px;
+    font-size: 16px;
+}
+
+#recipeIm {
+    display: block;
+    width: 60%;
+    margin: auto;
+    padding: 40px;
+}
